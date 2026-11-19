@@ -1,4 +1,4 @@
-# QIAL AWN pipeline — Jacob's working version
+# QIAL AWN pipeline
 
 Version 0.1.0 • Built from an audit of the supplied `awn-main(1).zip` • 2026-10-06
 
